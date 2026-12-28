@@ -1,0 +1,156 @@
+/* =========================================================
+   LAYOUT: corner icons, window, bars, bunny
+   ========================================================= */
+
+/* ---------- Corner controls (sun/moon + speaker) ---------- */
+.corner-controls {
+  position: fixed;
+  top: 14px;
+  left: 14px;
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  color: var(--color-icon);
+}
+
+.icon {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icon .fill { fill: currentColor; }
+
+/* Show the right icon for the current state */
+.icon-moon,
+[data-theme="dark"] .icon-sun { display: none; }
+[data-theme="dark"] .icon-moon { display: block; }
+
+.icon-sound-off,
+.sound-muted .icon-sound-on { display: none; }
+.sound-muted .icon-sound-off { display: block; }
+
+/* ---------- Window ---------- */
+.window {
+  width: min(var(--window-width), calc(100vw - 32px));
+  height: min(var(--window-height), calc(100dvh - 56px));
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--window-radius);
+  overflow: hidden;
+  background: var(--color-window);
+  transition: width .35s ease, height .35s ease, background-color .3s ease;
+}
+
+/* The home window is smaller, like your design */
+.window.is-home {
+  width: min(var(--home-width), calc(100vw - 32px));
+  height: min(var(--home-height), calc(100dvh - 56px));
+}
+
+/* ---------- Title bar ---------- */
+.title-bar {
+  flex: none;
+  height: var(--bar-height);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 28px 0 34px;
+  background: var(--color-bar);
+  border-bottom: var(--line-width) solid var(--color-line);
+  font-size: 1.35rem;
+  transition: background-color .3s ease;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.tab { padding: 6px 2px; }
+.tab[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+.tab-sep { opacity: .9; }
+
+.close-btn {
+  margin-left: auto;
+  padding: 6px 4px;
+  white-space: nowrap;
+}
+
+/* Home shows the "Home" label; other pages show tabs + [x] */
+.home-label { display: none; }
+.is-home .home-label { display: inline; }
+.is-home .tabs,
+.is-home .close-btn { display: none; }
+
+/* ---------- Middle area: the ONLY scrollable part ---------- */
+.window-content {
+  flex: 1;
+  min-height: 0;                 /* lets it shrink so it can scroll */
+  overflow-y: auto;
+  overscroll-behavior: contain;  /* scrolling here never moves the page */
+  -webkit-overflow-scrolling: touch;
+  padding: 32px 34px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-scrollbar) transparent;
+}
+.window-content::-webkit-scrollbar { width: 8px; }
+.window-content::-webkit-scrollbar-thumb {
+  background: var(--color-scrollbar);
+  border-radius: 8px;
+}
+
+/* ---------- Status bar ---------- */
+.status-bar {
+  flex: none;
+  height: var(--status-height);
+  display: flex;
+  align-items: center;
+  padding: 0 34px;
+  background: var(--color-bar);
+  border-top: var(--line-width) solid var(--color-line);
+  font-size: 1.35rem;
+  transition: background-color .3s ease;
+}
+
+/* ---------- Pages ---------- */
+.page { display: none; }
+.page.is-active {
+  display: block;
+  animation: page-in .25s ease;
+}
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ---------- Bunny (desktop only, see responsive.css) ---------- */
+.bunny {
+  position: fixed;
+  right: 40px;
+  bottom: 32px;
+  width: 104px;
+  display: none;
+  z-index: 10;
+}
+.bunny img { width: 100%; height: auto; }
+.bunny.is-playing img { animation: bunny-bop 1.5s ease-in-out infinite; }
+@keyframes bunny-bop {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}

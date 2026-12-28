@@ -1,0 +1,69 @@
+/* =========================================================
+   THEME: every color, font and size lives here.
+   Change a value once and it updates everywhere.
+   ========================================================= */
+
+:root,
+[data-theme="light"] {
+  /* Page */
+  --color-page-bg:        #ffffff;   /* background behind the window */
+  --color-icon:           #1f1f1f;   /* sun / moon / speaker icons */
+
+  /* Window */
+  --color-bar:            #b3b3b3;   /* title bar + status bar */
+  --color-window:         #d9d9d9;   /* gray middle area */
+  --color-line:           #777777;   /* divider lines + outlines */
+  --color-text:           #767676;   /* all text in the window */
+  --color-text-strong:    #6a6a6a;   /* headings */
+
+  /* Components */
+  --color-photo:          #b3b3b3;   /* photo placeholder fill */
+  --color-button:         #e6e6e6;   /* link buttons (Email, GitHub...) */
+  --color-button-hover:   #f0f0f0;
+  --color-tag:            #c9c9c9;   /* small tags (Interests) */
+  --color-scrollbar:      #a9a9a9;
+  --color-focus:          #5b8def;   /* keyboard focus ring */
+}
+
+/* Dark mode: fill these in with your own colors */
+[data-theme="dark"] {
+  --color-page-bg:        #1d1d20;
+  --color-icon:           #f1f1f1;
+
+  --color-bar:            #3b3b40;
+  --color-window:         #2a2a2e;
+  --color-line:           #8a8a92;
+  --color-text:           #c9c9cf;
+  --color-text-strong:    #e4e4ea;
+
+  --color-photo:          #3b3b40;
+  --color-button:         #34343a;
+  --color-button-hover:   #404047;
+  --color-tag:            #3f3f46;
+  --color-scrollbar:      #55555d;
+  --color-focus:          #8fb2ff;
+}
+
+:root {
+  /* Fonts */
+  --font-main: "Open Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* Window shape */
+  --window-radius:     20px;
+  --line-width:        4px;
+  --bar-height:        52px;
+  --status-height:     48px;
+
+  /* Window size (desktop) */
+  --window-width:      740px;
+  --window-height:     720px;
+  --home-width:        712px;
+  --home-height:       482px;
+
+  /* Hover effect (desktop only) */
+  --hover-scale:       1.1;
+  --hover-speed:       0.15s;
+
+  /* Typing animation */
+  --caret-color:       var(--color-text);
+}
