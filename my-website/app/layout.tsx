@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Open_Sans } from "next/font/google";
+import { Nunito } from "next/font/google";
 import "./globals.css";
 
-const openSans = Open_Sans({
+//openSans was originally used, replaced with Nunito font
+const openSans = Nunito({
   variable: "--font-open-sans",
   subsets: ["latin"],
 });
