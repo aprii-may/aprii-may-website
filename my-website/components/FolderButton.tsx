@@ -1,12 +1,11 @@
+import PopButton from "@/components/PopButton";
+
+// The folder. It doesn't open anything yet.
 export default function FolderButton() {
   return (
-    <button
-      type="button"
-      aria-label="Open folder"
-      className="cursor-pointer rounded-lg p-2 text-ink transition-transform duration-200 hover:-translate-y-1 hover:scale-105 active:translate-y-0 active:scale-95"
-    >
+    <PopButton label="Open folder" className="p-2 text-ink">
       <svg
-        className="w-32 sm:w-36"
+        className="w-32 lg:w-37"
         viewBox="0 0 149 115"
         fill="none"
         stroke="currentColor"
@@ -28,6 +27,6 @@ export default function FolderButton() {
           <path d="M54 79H94.6M60.5 64.7Q74.3 75 88.1 64.7M60.5 93.3Q74.3 83 88.1 93.3" />
         </g>
       </svg>
-    </button>
+    </PopButton>
   );
 }

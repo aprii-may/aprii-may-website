@@ -1,12 +1,26 @@
 @import "tailwindcss";
 @import "./colors.css";
 
+/* Lets Tailwind use your colors by name, such as bg-card and text-ink. */
 @theme inline {
   --color-page: var(--page);
   --color-card: var(--card);
   --color-bar: var(--bar);
   --color-ink: var(--ink);
-  --font-sans: var(--font-geist-sans);
+  --color-icon: var(--icon);
+  --font-sans: var(--font-open-sans);
+}
+
+/* Classes that start with "dark:" or "muted:" apply only in that setting. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@custom-variant muted (&:where([data-sound="off"], [data-sound="off"] *));
+
+/* On desktop, everything grows and shrinks with the window, so the card always
+   fills it like in the design. 0.75rem is the smallest it can get. */
+@media (min-width: 64rem) {
+  html {
+    font-size: max(0.75rem, min(1.1713vw, 2.0833vh));
+  }
 }
 
 body {
