@@ -1,0 +1,13 @@
+:root {
+  --page: #ffffff;
+  --card: #d9d9d9;
+  --bar: #b3b3b3;
+  --ink: #737373;
+}
+
+[data-theme="dark"] {
+  --page: #1c1c1e;
+  --card: #2f2f33;
+  --bar: #434348;
+  --ink: #d6d6da;
+}
