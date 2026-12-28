@@ -1,3 +1,5 @@
+import "./folder-animation.css";
+
 type WindowCardProps = {
   title: string; // the text in the top bar
   children: React.ReactNode; // whatever goes in the middle
@@ -7,7 +9,7 @@ type WindowCardProps = {
 export default function WindowCard({ title, children }: WindowCardProps) {
   return (
     <main className="flex min-h-svh items-center justify-center px-4 py-16 lg:py-8">
-      <section className="w-full max-w-[44.625rem] overflow-hidden rounded-lg border-2 border-ink bg-card">
+      <section className="home-card w-full max-w-[44.625rem] overflow-hidden rounded-lg border-2 border-ink bg-card">
         <div className="flex h-12 items-center border-b-2 border-ink bg-bar px-5 text-lg sm:px-9 lg:h-[3.375rem] lg:text-[1.375rem]">
           {title}
         </div>

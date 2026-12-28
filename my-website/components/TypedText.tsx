@@ -32,7 +32,11 @@ export default function TypedText({ text }: { text: string }) {
       timer = setTimeout(step, wait);
     }
 
-    return () => clearTimeout(timer);
+    return () => { 
+      clearTimeout(timer);
+      setTypedCount(0);
+    };
+    
   }, [text]);
 
   return (

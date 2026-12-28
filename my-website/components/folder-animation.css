@@ -1,0 +1,32 @@
+/* The window growing out of the folder, and shrinking back into it. */
+::view-transition-group(.folder-opening),
+::view-transition-group(.folder-closing) {
+  animation-duration: 500ms; /* bigger is slower */
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1; /* in front of the home card */
+}
+
+/* Stretch the folder and the window to the moving box, so they stay lined up. */
+::view-transition-old(.folder-opening),
+::view-transition-new(.folder-opening),
+::view-transition-old(.folder-closing),
+::view-transition-new(.folder-closing) {
+  height: 100%;
+  animation-duration: 150ms;
+}
+
+/* When closing, the window turns into the folder at the very end.
+   350ms + 150ms = the 500ms above. */
+::view-transition-old(.folder-closing),
+::view-transition-new(.folder-closing) {
+  animation-delay: 350ms;
+}
+
+/* The home card stays still behind the window. */
+.home-card {
+  view-transition-name: home-card;
+}
+::view-transition-old(home-card),
+::view-transition-new(home-card) {
+  animation: none;
+}
