@@ -1,19 +1,19 @@
-/* Every color on the site. Change one here and it changes everywhere. */
-
 /* Light mode */
 :root {
-  --page: #ffffff; /* background behind the card */
-  --card: #d9d9d9; /* light gray: middle of the card */
-  --bar: #b4b4b4;  /* medium gray: top and bottom bars */
-  --ink: #737373;  /* dark gray: text, outlines and the folder */
-  --icon: #000000; /* the icons in the corner */
+  --page: #ffffff;  /* behind the window */
+  --card: #f2e7d5;  /* middle of the window */
+  --bar: #c5a690;   /* top and bottom bars, photo box */
+  --ink: #3b2a20;   /* outlines and small words */
+  --title: #7b5e49; /* bold words and the folder */
+  --icon: #3b2a20;  /* icons in the corner */
 }
 
 /* Dark mode */
 [data-theme="dark"] {
-  --page: #1c1c1e;
-  --card: #2f2f33;
-  --bar: #434348;
-  --ink: #d6d6da;
-  --icon: #ffffff;
+  --page: #1f1814;
+  --card: #32271f;
+  --bar: #4d3b2f;
+  --ink: #f2e7d5;
+  --title: #d9b99f;
+  --icon: #f2e7d5;
 }

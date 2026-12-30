@@ -4,7 +4,7 @@ import PopButton from "@/components/PopButton";
 // The folder. It opens the About page, which grows out of it.
 export default function FolderButton() {
   return (
-    <PopButton href="/about" label="Open folder" className="p-2 text-ink">
+    <PopButton href="/about" label="Open folder" className="p-2 text-[var(--title)]">
       {/* The same name as in FolderWindow, so one turns into the other */}
       <ViewTransition name="folder" share="folder-closing" default="none">
         <svg

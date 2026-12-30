@@ -25,9 +25,9 @@ export default function FolderWindow({
     <main className="flex h-svh items-center justify-center px-4 pb-4 pt-14 lg:py-4">
       {/* The same name as in FolderButton, so one turns into the other */}
       <ViewTransition name="folder" share="folder-opening" default="none">
-        <section className="flex h-full max-h-[44.625rem] w-full max-w-[46.25rem] flex-col overflow-hidden rounded-lg border-2 border-ink bg-card">
+        <section className="flex h-full max-h-[44.625rem] w-full max-w-[46.25rem] flex-col overflow-hidden rounded-lg border-[1px] border-ink bg-card">
           {/* Top bar */}
-          <div className="flex h-12 shrink-0 items-center justify-between border-b-2 border-ink bg-bar px-4 sm:px-8 sm:text-xl lg:h-[3.375rem] lg:text-[1.375rem]">
+          <div className="flex h-12 shrink-0 items-center justify-between border-b-[1px] border-ink bg-bar px-4 sm:px-8 sm:text-xl lg:h-[3.375rem] lg:text-[1.375rem]">
             <nav className="flex items-center gap-2.5 sm:gap-6">
               {pages.map((page, index) => (
                 <Fragment key={page.href}>
@@ -56,7 +56,7 @@ export default function FolderWindow({
           </div>
 
           {/* Bottom bar */}
-          <div className="flex h-12 shrink-0 items-center border-t-2 border-ink bg-bar px-4 sm:px-8 sm:text-xl lg:h-[3.25rem] lg:text-[1.375rem]">
+          <div className="flex h-12 shrink-0 items-center border-t-[1px] border-ink bg-bar px-4 sm:px-8 sm:text-xl lg:h-[3.25rem] lg:text-[1.375rem]">
             {currentPage?.name}
           </div>
         </section>

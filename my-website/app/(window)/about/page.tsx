@@ -7,7 +7,7 @@ export default function About() {
   return (
     <div className="flex flex-col gap-6 sm:flex-row sm:gap-9">
       {/* The empty square for your photo */}
-      <div className="aspect-square w-40 shrink-0 rounded-xl border-2 border-ink bg-bar sm:w-[14.375rem]" />
+      <div className="aspect-square w-40 shrink-0 rounded-xl border-[1px] border-ink bg-bar sm:w-[14.375rem]" />
 
       <div>
         <h1 className="text-3xl font-bold">About Me</h1>

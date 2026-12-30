@@ -27,3 +27,7 @@ body {
   background: var(--page);
   color: var(--ink);
 }
+
+h1 {
+  color: var(--title);
+}
