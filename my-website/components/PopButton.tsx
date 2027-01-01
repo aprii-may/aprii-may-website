@@ -37,7 +37,13 @@ export default function PopButton({
 
   if (href) {
     return (
-      <Link href={href} aria-current={current ? "page" : undefined} {...shared}>
+      <Link
+        href={href}
+        // Links to other websites open in a new tab.
+        target={href.startsWith("http") ? "_blank" : undefined}
+        aria-current={current ? "page" : undefined}
+        {...shared}
+      >
         {children}
       </Link>
     );
