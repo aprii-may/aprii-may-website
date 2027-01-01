@@ -1,0 +1,13 @@
+/* On computers, the whole site grows and shrinks with the browser window, so
+   the card always fits like in the design. 0.625rem is the smallest it can get.
+   This takes the place of the font-size in app/globals.css. */
+@media (min-width: 48rem) and (min-height: 30rem) {
+  :root {
+    font-size: min(1rem, 2vh);
+  }
+}
+@media (min-width: 64rem) {
+  :root {
+    font-size: max(0.625rem, min(1.1713vw, 2.0833vh));
+  }
+}

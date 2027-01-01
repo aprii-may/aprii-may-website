@@ -12,11 +12,11 @@ export default function Home() {
         <SoundToggle />
       </div>
       <WindowCard title="Home">
-        <h1 className="text-4xl font-bold sm:text-6xl lg:text-[4.375rem] lg:leading-tight">
+        <h1 className="text-4xl font-bold sm:text-6xl lg:text-[4.1875rem] lg:leading-tight">
           <TypedText text="Hi, I’m April!" />
         </h1>
-        <p className="mt-4 text-base sm:text-xl lg:mt-5 lg:text-[1.375rem]">
-          A mathematics &amp; computer science student at UCLA
+        <p className="mt-4 text-base sm:text-xl lg:mt-5 lg:text-[1.35rem]">
+          Welcome to my Personal Website
         </p>
         <div className="mt-6 lg:mt-7">
           <FolderButton />

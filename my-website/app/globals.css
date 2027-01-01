@@ -17,9 +17,14 @@
 
 /* On desktop, everything grows and shrinks with the window, so the card always
    fills it like in the design. 0.75rem is the smallest it can get. */
+@media (min-width: 48rem) and (min-height: 30rem) {
+  html {
+    font-size: min(1rem, 2vh);
+  }
+}
 @media (min-width: 64rem) {
   html {
-    font-size: max(0.75rem, min(1.1713vw, 2.0833vh));
+    font-size: max(0.625rem, min(1.1713vw, 2.0833vh));
   }
 }
 

@@ -4,8 +4,11 @@ let audio: AudioContext | undefined;
 // The browser makes the sound itself, so there's no audio file.
 export function playSound() {
   if (document.documentElement.dataset.sound === "off") return;
+  // Browsers block sound until the visitor has clicked or tapped something.
+  if (navigator.userActivation?.hasBeenActive === false) return;
 
   audio ??= new AudioContext();
+  audio.resume(); // phones can pause a site's sound, so turn it back on
   const start = audio.currentTime;
   const end = start + 0.12; // length in seconds
 

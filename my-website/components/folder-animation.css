@@ -1,3 +1,5 @@
+@import "./window-size.css";
+
 /* The window growing out of the folder, and shrinking back into it. */
 ::view-transition-group(.folder-opening),
 ::view-transition-group(.folder-closing) {
