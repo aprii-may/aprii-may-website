@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
 import FolderButton from "@/components/FolderButton";
 import SoundToggle from "@/components/SoundToggle";
 import ThemeToggle from "@/components/ThemeToggle";
 import TypedText from "@/components/TypedText";
 import WindowCard from "@/components/WindowCard";
+
+// The name on the browser tab.
+export const metadata: Metadata = { title: "April Pan" };
 
 export default function Home() {
   return (

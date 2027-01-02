@@ -4,7 +4,7 @@ import myopia from "@/public/work/myopia.jpg";
 import predictionMarkets from "@/public/work/prediction-markets.jpg";
 import shake from "@/public/work/shake.jpg";
 
-export const metadata: Metadata = { title: "Work | April" };
+export const metadata: Metadata = { title: "Work | April Pan" };
 
 // The first project is at the top left, and the next one is to its right.
 // To add a project, copy one { } block and paste it where you want it.

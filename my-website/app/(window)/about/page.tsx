@@ -7,7 +7,7 @@ import library from "@/public/about/library.jpg";
 import rabbitSitting from "@/public/about/rabbit-sitting.png";
 import rabbitStanding from "@/public/about/rabbit-standing.png";
 
-export const metadata: Metadata = { title: "About | April" };
+export const metadata: Metadata = { title: "About | April Pan" };
 
 const heading = "text-3xl font-bold text-[var(--title)]";
 const text = "text-base sm:text-xl lg:text-[1.375rem] lg:leading-[1.875rem]";

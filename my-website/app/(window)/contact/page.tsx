@@ -12,7 +12,7 @@ import fluffy from "@/public/contact/fluffy.jpg";
 import rabbitBouquet from "@/public/contact/rabbit-bouquet.png";
 import rabbit from "@/public/contact/rabbit.jpg";
 
-export const metadata: Metadata = { title: "Contact | April" };
+export const metadata: Metadata = { title: "Contact | April Pan" };
 
 // Where the three banners go.
 const email = "apriimay@g.ucla.edu";
